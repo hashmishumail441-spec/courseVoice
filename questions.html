@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Questions | CourseVoice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a class="brand" href="./index.html">CourseVoice</a>
+
+            <div class="links">
+                <a href="./index.html">Home</a>
+                <a href="feedback.html">Feedback</a>
+                <a href="analytics.html">Analytics</a>
+                <a href="comparison.html">Compare</a>
+                <a href="instructor.html">Instructor</a>
+                <a class="active" href="questions.html">Questions</a>
+                <a href="login.html">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1>Question management</h1>
+
+        <p>Example question list and preview form.</p>
+
+        <article>
+
+            <ol>
+                <li>How clear was the teaching?</li>
+                <li>How useful was the course content?</li>
+                <li>What improvements would you suggest?</li>
+            </ol>
+
+        </article>
+
+        <form action="questions.html">
+
+            <label>
+                New question
+
+                <textarea required rows="3"
+                    placeholder="Enter a question"></textarea>
+            </label>
+
+            <label>
+                Question type
+
+                <select>
+                    <option>Rating</option>
+                    <option>Comment</option>
+                </select>
+            </label>
+
+            <p class="note">
+                Preview only. Questions cannot be saved
+                in this prototype.
+            </p>
+
+            <button>Reset preview</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        CourseVoice • Academic project • Roll 8, 9 &amp; 16
+        <br>
+        HTML &amp; CSS prototype — sample data only
+    </footer>
+
+</body>
+</html>

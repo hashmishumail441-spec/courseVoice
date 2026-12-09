@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Feedback | CourseVoice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a class="brand" href="./index.html">CourseVoice</a>
+
+            <div class="links">
+                <a href="./index.html">Home</a>
+                <a class="active" href="feedback.html">Feedback</a>
+                <a href="analytics.html">Analytics</a>
+                <a href="comparison.html">Compare</a>
+                <a href="instructor.html">Instructor</a>
+                <a href="questions.html">Questions</a>
+                <a href="login.html">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1>Course feedback</h1>
+
+        <p>
+            Anonymous feedback form.
+            No name or roll number is required.
+        </p>
+
+        <form action="thanks.html" method="get">
+
+            <label>
+                Course
+                <select required>
+                    <option value="">Choose a course</option>
+                    <option>Python Programming</option>
+                    <option>Web Development</option>
+                    <option>Calculus</option>
+                </select>
+            </label>
+
+            <label>
+                Instructor
+                <select required>
+                    <option value="">Choose instructor</option>
+                    <option>Instructor A</option>
+                    <option>Instructor B</option>
+                    <option>Instructor C</option>
+                </select>
+            </label>
+
+            <label>
+                Teaching clarity
+                <select required>
+                    <option value="">Choose rating</option>
+                    <option>5 - Excellent</option>
+                    <option>4 - Good</option>
+                    <option>3 - Average</option>
+                    <option>2 - Fair</option>
+                    <option>1 - Poor</option>
+                </select>
+            </label>
+
+            <label>
+                Course content
+                <select required>
+                    <option value="">Choose rating</option>
+                    <option>5 - Excellent</option>
+                    <option>4 - Good</option>
+                    <option>3 - Average</option>
+                    <option>2 - Fair</option>
+                    <option>1 - Poor</option>
+                </select>
+            </label>
+
+            <label>
+                Comments
+                <textarea rows="4" placeholder="Share your suggestions"></textarea>
+            </label>
+
+            <p class="note">
+                Demo only: entries are not stored or transmitted.
+            </p>
+
+            <button>Submit feedback</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        CourseVoice • Academic project • Roll 8, 9 &amp; 16
+        <br>
+        HTML &amp; CSS prototype — sample data only
+    </footer>
+
+</body>
+</html>
